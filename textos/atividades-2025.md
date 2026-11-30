@@ -1,3 +1,13 @@
+## MAIO de 2026
+BATE-PAPO COM OS FRADES AGOSTINIANOS FABIANO JULIÃO E MACIEL ALVES BUENO 
+Tema: "Papa Leão XIV, Santo Agostinho e a Ordem Agostiniana" 
+Plataforma Youtube, 29/05, às 20h.
+
+![](/img/carta-2026-05-29.png)
+
+[Para assistir o vídeo clique aqui!](https://youtube.com/live/DhxFxdnN9-0)
+
+
 ## MARÇO de 2026
 BATE-PAPO COM IVAN RODRIGUES 
 Tema: "Da Caverna para a Luz: um história de autoconhecimento" 
